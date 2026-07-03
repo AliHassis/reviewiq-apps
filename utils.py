@@ -258,7 +258,7 @@ def _find_column(columns, hints):
     cols_lower = {c: str(c).lower() for c in columns}
     for col, low in cols_lower.items():
         for h in hints:
-            if h in low:
+            if low == h:
                 return col
     return None
 
